@@ -1,0 +1,19 @@
+[project]
+name = "test-skylos-q802-3"
+version = "0.1.0"
+description = "Empirical fixtures to map Skylos Q802/Q803 emission and exemption rules."
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = []
+
+[dependency-groups]
+dev = [
+    "skylos>=4.12.0",
+]
+
+[tool.skylos]
+confidence = 0
+ignore = []
+
+[tool.skylos.gate]
+strict = true
